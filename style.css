@@ -1,0 +1,180 @@
+* {
+ box-sizing: border-box;
+ margin: 0;
+ padding: 0;
+ font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+
+body {
+ background-color: #0F172A;
+ padding: 30px;
+ color:#E5E7EB;
+}
+
+
+.container {
+ max-width: 1200px;
+ margin: auto;
+ background-color: #1E293B;
+ padding: 30px;
+ border-radius: 16px;
+ box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+
+h1 {
+ text-align: center;
+ color: #6EE7B7;
+ margin-bottom: 10px;
+ font-size: 34px;
+ letter-spacing: 1px;
+}
+
+.subtitle {
+ text-align: center;
+ color: #9CA3AF;
+ margin-bottom: 30px;
+ font-size: 15px;
+}
+
+
+.table-wrapper {
+ overflow-x: auto;
+}
+
+
+table {
+ width: 100%;
+ border-collapse: collapse;
+ min-width: 800px;
+ background-color: #111827;
+ border-radius: 12px;
+ overflow: hidden;
+}
+
+
+th {
+ background-color:#065F46;
+ color: hashtag#ECFDF5;
+ padding: 16px;
+ font-size: 14px;
+ font-weight: 600;
+}
+
+
+td {
+ padding: 15px;
+ text-align: center;
+ border-bottom: 1px solid #1F2937;
+ font-size: 14px;
+ color:#E5E7EB;
+}
+
+
+input {
+ width: 90px;
+ padding: 8px;
+ border-radius: 8px;
+ border: 1px solid #374151;
+ background-color: #020617;
+ color:#E5E7EB;
+ text-align: center;
+}
+
+input:focus {
+ outline: none;
+ border-color:#6EE7B7;
+}
+
+
+.status-normal {
+ color:#6EE7B7;
+ font-weight: bold;
+}
+
+.status-high {
+ color: #F87171;
+ font-weight: bold;
+}
+
+.status-low {
+ color:#FACC15;
+ font-weight: bold;
+}
+
+
+button {
+ display: block;
+ margin: 35px auto 0;
+ padding: 15px 40px;
+ background: linear-gradient(135deg, #10B981, #047857);
+ color: #ECFDF5;
+ border: none;
+ border-radius: 14px;
+ font-size: 16px;
+ font-weight: 600;
+ cursor: pointer;
+ transition: 0.3s ease;
+}
+
+button:hover {
+ transform: translateY(-3px);
+ opacity: 0.9;
+}
+
+
+.note {
+ text-align: center;
+ margin-top: 25px;
+ font-size: 13px;
+ color: #9CA3AF;
+}
+
+
+@media (min-width: 1024px) {
+ body {
+ padding: 50px;
+ }
+
+ h1 {
+ font-size: 38px;
+ }
+
+ td, th {
+ font-size: 15px;
+ }
+}
+
+
+@media (max-width: 768px) {
+ h1 {
+ font-size: 26px;
+ }
+
+ input {
+ width: 70px;
+ }
+
+ button {
+ width: 100%;
+ }
+}
+
+@media (max-width: 480px) {
+ body {
+ padding: 15px;
+ }
+
+ .container {
+ padding: 20px;
+ }
+
+ h1 {
+ font-size: 22px;
+ }
+
+ .subtitle {
+ font-size: 13px;
+ }
+}
