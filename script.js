@@ -13,7 +13,7 @@ const tests = [
 
 const tableBody = document.getElementById("tableBody");
 
-// Build table
+
 tests.forEach((test, index) => {
  const row = document.createElement("tr");
 
@@ -27,7 +27,7 @@ tests.forEach((test, index) => {
  tableBody.appendChild(row);
 });
 
-// Check results
+
 document.getElementById("checkBtn").addEventListener("click", () => {
  tests.forEach((test, index) => {
  const input = document.getElementById(`result-${index}`);
@@ -43,16 +43,16 @@ document.getElementById("checkBtn").addEventListener("click", () => {
 
  if (value < test.min) {
  statusCell.textContent = "Low";
- statusCell.style.background = "hashtag#FBC02D";
+ statusCell.style.background = "#FBC02D";
  statusCell.style.color = "#000";
  } else if (value > test.max) {
  statusCell.textContent = "High";
- statusCell.style.background = "hashtag#E53935";
- statusCell.style.color = "hashtag#fff";
+ statusCell.style.background = "#E53935";
+ statusCell.style.color = "#fff";
  } else {
  statusCell.textContent = "Normal";
- statusCell.style.background = "hashtag#4CAF50";
- statusCell.style.color = "hashtag#fff";
+ statusCell.style.background = "#4CAF50";
+ statusCell.style.color = "#fff";
  }
  });
 });
